@@ -1,0 +1,8 @@
+langchain
+ipykernel
+langchain-google-genai
+streamlit
+google-generative-ai
+puthon-dotenv
+PyPDF2
+faiss-cpu
