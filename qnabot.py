@@ -10,7 +10,7 @@ try:
 except Exception as e:
     st.error(f"Error initializing Gemini client: {e}")
     st.stop()
-    
+
 # 2. Define the model name as a string constant
 GEMINI_MODEL = "gemini-2.5-flash"
 
@@ -39,11 +39,3 @@ if submit:
     response=get_gemini_response(input_question)
     st.subheader("Response from Gemini LLM")
     st.write(response)
-
-
-
-
-
-
-
-
